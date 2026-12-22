@@ -1,0 +1,11 @@
+{
+  "team_tag": "aabc42",
+  "team_seed_prefix": "aabc42b16864b6f5",
+  "team_port": 8608,
+  "collected_at_utc": "2026-12-22T11:16:43Z",
+  "deadline_paris": "2027-01-03 23:59:59",
+  "git_head": "41ab332da7d30cd10531272b6dfb849713742a32",
+  "issue_count": 9,
+  "check_summary": {"modules":{"M01":true,"M02":true,"M03":true,"M04":true,"M05":true,"M06":true,"M07":true,"M08":true,"M09":true},"passed":9,"checked":9,"score":30.0,"max":30.0},
+  "fingerprint_sha256": "1201b7a67c85ac7e563ce1ff2a5582777ff264528e4319eab5b4643d08773580"
+}

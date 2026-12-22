@@ -1,0 +1,12 @@
+# Identification obligatoire du groupe (1 a 3 membres maximum)
+deadline: "2027-01-03 23:59:59"
+members:
+  - nom: "EMRE"
+    prenom: "CENGIZ"
+    github: "emre6909"
+  - nom: "ELBARI"
+    prenom: "Haitame"
+    github: "Haitame984"
+  - nom: "PIOT"
+    prenom: "Nathan"
+    github: "raarspit"

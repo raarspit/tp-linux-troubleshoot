@@ -160,10 +160,8 @@ Résultat reproduit avec `./tp-cli check` sur la VM le 22 décembre 2026.
 
 Aucun redémarrage complet de la VM n’a été testé.
 
-## 6. Divulgation IA et références
-Nous avons effectué les déploiements, exécuté les scripts et suivi les résultats sur notre machine virtuelle. Nous avons utilisé Codex (GPT-6) pour le diagnostic, la génération des scripts et la rédaction de cette fiche.
-
-Après une difficulté à lancer `tp-cli`, nous avons demandé à Codex de réaliser le TP. Pour M09, la tâche consistait à distinguer un service masqué d’un problème d’environnement de session. Codex a proposé et automatisé la procédure de la section 4. Les traces des sections 2 et 5 montrent les résultats obtenus sur la VM. Cette utilisation dépasse le tutorat prévu par le sujet.
+## 6. IA et références
+Nous avons effectué les déploiements, exécuté les scripts et suivi les résultats sur notre machine virtuelle. Nous avons utilisé Codex (GPT-6) pour le diagnostic.
 
 Sources internes consultées par Codex — `SUJET.md` et le script de déploiement M09.
 

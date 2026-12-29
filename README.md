@@ -46,7 +46,7 @@ Pour une prochaine intervention, il serait utile de vérifier chaque résultat a
 
 ### Répartition et recours à l’IA
 
-Nous avons effectué les déploiements, exécuté les scripts et suivi les résultats sur notre machine virtuelle. Nous avons utilisé Codex (GPT-6) pour le diagnostic, la génération des scripts et la rédaction des tickets. Codex a rédigé cette synthèse à partir des traces de la VM. Cette utilisation dépasse le tutorat prévu par le sujet.
+L’équipe a déployé les modules, lancé les scripts et suivi les résultats sur la VM, et Codex (GPT-6) a réalisé le diagnostic et rédigé scripts, tickets et synthèse, au-delà du tutorat autorisé.
 
 Le champ `assignee` désigne la personne chargée de relire chaque fiche. Le retour personnel des trois membres reste à recueillir.
 <!-- <<< bilan-equipe <<< -->
